@@ -3,35 +3,28 @@
 
 Overview
 
-This project demonstrates text communication using Morse code encoding and decoding. Characters are converted into Morse signals (dots and dashes), which are transmitted using LEDs/buzzer and can be decoded back into readable text. It is implemented with Arduino for real-time signalling in low-bandwidth or emergency communication.
+-This project demonstrates text communication using Morse code encoding and decoding. Characters are converted into Morse signals (dots and dashes), which are transmitted using LEDs/buzzer and can be decoded back into readable text. It is implemented with Arduino for real-time signalling in low-bandwidth or emergency communication.
 
 Features
 
-Convert text to Morse code signals
-
-Transmit Morse code using LED and/or buzzer
-
-Decode Morse signals back into readable text
-
-Real-time communication with Arduino
+-> Convert text to Morse code signals
+-> Transmit Morse code using LED and/or buzzer
+-> Decode Morse signals back into readable text
+->Real-time communication with Arduino
 
 Technologies Used
 
--Arduino Uno
-
--LED & Buzzer
-
--Resistors, jumper wires
-
--Arduino IDE
+ -Arduino Uno
+ -LED & Buzzer
+ -Resistors, jumper wires
+ -Arduino IDE
 
 Learning Outcomes
 
 Through this project, I learned:
 
-Basics of Morse code encoding and decoding
-
-Handling real-time signals with Arduino
+-> Basics of Morse code encoding and decoding
+-> Handling real-time signals with Arduino
 
 Implementing communication in low-bandwidth systems.
 Acknowledgement & Notes
